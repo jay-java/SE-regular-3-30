@@ -29,10 +29,22 @@ void main(){
     p += q; //p = p+q
 
     //3.relational operator -> >,>=,<,<=,==,!=
+    //5.logical -> &&, || ,!
+
 
     //4.unary -> ++,--
-
-    //5.logical -> &&, || ,!
+    int a1 = 12;
+    a1++; // a1= a1 +1; -> Post increment
+    printf("a1 = %d\n",a1);//13
+    a1--; // a1 = a1-1
+    printf("a1 = %d\n",a1);//12
+    ++a1; 
+    printf("a1 = %d\n",a1);//13
+    --a1; // 12
+    //A1 = 12
+    int b1 = ++a1;
+    printf("b1 = %d\n",b1);
+    printf("a1 = %d\n",a1);
 
     //6.turnary ->
 
