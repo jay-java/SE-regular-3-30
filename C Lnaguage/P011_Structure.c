@@ -1,5 +1,5 @@
-#include <stdio.h>
-#include<string.h>
+// #include <stdio.h>
+// #include<string.h>
 //strcutre is user define data-type
 //to declare a strcutre we have to use struct keyword
 

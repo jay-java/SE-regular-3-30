@@ -56,4 +56,7 @@ void main(){
     }
     printf("max = %d",max);
 
+    printf("enter size of array : ");
+    int size;
+    scanf("%d",&size);
 }
