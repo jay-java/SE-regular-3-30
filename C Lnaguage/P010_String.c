@@ -4,7 +4,7 @@
 void main(){
     char strName[] = {'u','s','e','r'};
     printf("name = %s\n",strName);
-    char name[] = "here is my username and i am learning c language";
+    char name[] = "here is 123 my username and i am learning c language";
     printf("st = %s\n",name);
     int len = strlen(name);
     printf("lenght of name = %d\n",len);

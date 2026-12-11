@@ -7,5 +7,4 @@ void main(){
     printf("Hello developers\n");
     printf("hello");
     printf("hello again");
-
 }
